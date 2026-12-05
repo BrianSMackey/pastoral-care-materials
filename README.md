@@ -18,11 +18,11 @@ Scripture quotations and other short cited excerpts remain under their original 
 
 ## Materials
 
-Each piece is included as a PDF. Where an editable Word file was available, it is included as well.
+Each piece is included as a PDF.
 
 ### A Spiritual Workbook: Moral Injury, Shame, and the Way Back to Wholeness
 
-[PDF](materials/Moral-Injury-Spiritual-Workbook.pdf) · [Word](materials/Moral-Injury-Spiritual-Workbook.docx)
+[PDF](materials/Moral-Injury-Spiritual-Workbook.pdf)
 
 A 45-page spiritual care workbook for people carrying moral injury, shame, guilt, or betrayal, including veterans, first responders, healthcare workers, people in recovery, and others. It explains moral injury in plain language, offers grounding and healing practices, and stays inclusive: readers may bring a faith tradition, a personal spiritual path, or none. It is meant as a companion to therapy and medical care, not a replacement.
 
@@ -30,7 +30,7 @@ A 45-page spiritual care workbook for people carrying moral injury, shame, guilt
 
 ### Brief Pastoral Counseling: Short-Term Approaches for Pastors and Chaplains
 
-[PDF](materials/Brief-Pastoral-Counseling-Handbook.pdf) · [Word](materials/Brief-Pastoral-Counseling-Handbook.docx)
+[PDF](materials/Brief-Pastoral-Counseling-Handbook.pdf)
 
 A large-print handbook (November 2026) on short-term pastoral counseling. It presents fifteen approaches with session frameworks, composite teaching dialogues, faith resources, ethics, referral guidance, and worksheets, so a pastor or chaplain can help someone turn a corner in a few conversations. The book is ecumenical, written for Protestant and Catholic readers, with notes for interfaith and spiritual-but-not-religious settings.
 
@@ -38,7 +38,7 @@ A large-print handbook (November 2026) on short-term pastoral counseling. It pre
 
 ### Gratitude: A Workshop Handout
 
-[PDF](materials/Gratitude-Workshop-Handout.pdf) · [Word](materials/Gratitude-Workshop-Handout.docx)
+[PDF](materials/Gratitude-Workshop-Handout.pdf)
 
 A 23-page workshop handout that turns research on gratitude into plain language and simple practice. It draws on work from Harvard University’s Human Flourishing Program, the Harvard T.H. Chan School of Public Health, and the Harvard Study of Adult Development, and offers practices such as a gratitude list, “three good things,” a gratitude letter, and savoring, along with a visio divina reflection and a personal practice page.
 
@@ -46,7 +46,7 @@ A 23-page workshop handout that turns research on gratitude into plain language 
 
 ### Crafting a Rule of Life
 
-[PDF](materials/Crafting-a-Rule-of-Life.pdf) · [Word](materials/Crafting-a-Rule-of-Life.docx)
+[PDF](materials/Crafting-a-Rule-of-Life.pdf)
 
 A 30-page Scripture-saturated workbook from Heart, Mind & Soul Care, drawing on the Psalms, Proverbs, and the Gospel of John, and on both Catholic and Protestant wisdom. It helps a person shape a simple, livable pattern of prayer and daily faithfulness, and it notes plainly where the two traditions differ so readers can pray with a clear conscience.
 
